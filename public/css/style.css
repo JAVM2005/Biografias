@@ -1,0 +1,54 @@
+/* Reset básico */
+body, h1, h3, p {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fondo y alineación general */
+body {
+  background-color:#c5fbfd;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor principal */
+.contenedor {
+  background: #e8ffd0;
+  max-width: 800px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Título */
+.titulo h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Imagen */
+.image img {
+  width: 250px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Detalles */
+.detalles h3 {
+  font-size: 1.4rem;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.detalles p {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: justify;
+}
